@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leon Muigai</title>
+</head>
+    <style>
+        body {
+            padding: 0;
+            margin: 0;
+            font-family: 'Times New Roman', Times, serif, sans-serif;
+        }
+
+        #header {
+            background-color: #0042a5;
+            color: white;
+            padding: 40px 30px;
+        }
+
+        #content {
+            padding: 30px;
+        }
+
+        #footer {
+            background-color: #444444;
+            color: white;
+            padding: 20px 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="header">
+        <h1>Hi, I'm Leon Muigai</h1>
+        <p>Aspiring Software Developer | JavaScript Enthusiast</p>
+    </div>
+
+    <div id="content">
+
+        <h2>About Me</h2>
+        <p>
+            My name is Leon Muigai, a Software Development student at Moringa School, Class of 2026.
+            I have started learning HTML, CSS, and Javascript and I am passionate about building interactive, motion-rich websites
+            while continuously improving my coding skills. I enjoy creating clean, responsive and user-friendly applications.
+            Outside of coding, I enjoy playing video games and swimmming and I'm also interested in product design
+            using tools like Figma, Webflow and Framer. I'm always looking to grow and explore modern web developmet trends and technologies.
+        </p>
+
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Working with arrays and objects</li>
+            <li>DOM manipulation</li>
+            <li>Basic problem solving</li>
+        </ul>
+
+        <h2>My Projects</h2>
+
+        <h3>JavaScript Calculator</h3>
+        <p>This is a calculator I built using HTML, CSS and JavaScript. It does basic math and keeps a history of calculations.</p>
+
+        <input type="text" id="display" readonly /><br><br>
+
+        <button onclick="addToDisplay('7')">7</button>
+        <button onclick="addToDisplay('8')">8</button>
+        <button onclick="addToDisplay('9')">9</button>
+        <button onclick="addToDisplay('+')">+</button><br>
+
+        <button onclick="addToDisplay('4')">4</button>
+        <button onclick="addToDisplay('5')">5</button>
+        <button onclick="addToDisplay('6')">6</button>
+        <button onclick="addToDisplay('-')">-</button><br>
+
+        <button onclick="addToDisplay('1')">1</button>
+        <button onclick="addToDisplay('2')">2</button>
+        <button onclick="addToDisplay('3')">3</button>
+        <button onclick="addToDisplay('*')">*</button><br>
+
+        <button onclick="addToDisplay('0')">0</button>
+        <button onclick="addToDisplay('.')">.</button>
+        <button onclick="calculate()">=</button>
+        <button onclick="addToDisplay('/')">/</button><br><br>
+
+        <button onclick="clearDisplay()">Clear</button>
+
+        <h4>History:</h4>
+        <ul id="historyList"></ul>
+
+        <h3>Portfolio Website</h3>
+        <p>This is my very first website you are looking at right now. I built it using HTML and CSS Woohoo.</p>
+
+        <h2>Contact Me</h2>
+        <p>Email: leon.muigai@student.moringaschool.com</p>
+        <p>GitHub: github.com/cybernomad-cmd</p>
+        <p>Feel free to reach out if you want to work together or just say hi!</p>
+
+    </div>
+
+    <div id="footer">
+        <p>Made by Leon Muigai 2026</p>
+    </div>
+
+    <script src="calculator.js"></script>
+
+</body>
+</html>
